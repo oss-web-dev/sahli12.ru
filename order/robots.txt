@@ -1,5 +1,18 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
 Allow: /
+
+# Private order pages: payment and order tracking. The public menu stays open.
+Disallow: /order/track/
+Disallow: /order/pay/
+Disallow: /order/checkout
+Disallow: /order/finish
+
+# Standalone (non-/order/) build paths.
+Disallow: /track/
+Disallow: /pay/
 Disallow: /checkout
 Disallow: /finish
+
+# Yandex: ignore token and payment query parameters when indexing URLs.
+Clean-param: token&mdOrder&orderId&checksum
