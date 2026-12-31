@@ -1,0 +1,1 @@
+import{k as a,as as s,w as r}from"./DOcmEWpF.js";import{d as l}from"./W_wMbcwk.js";function u(){const n=a(),o="mainContentRef",t=s(o);function e(){t.value?.scrollTo(0,0)}return r(()=>n.fullPath,()=>{e()}),{mainContentRefTitle:o,mainContentRef:t,toTop:e}}const m=l(u);export{m as u};
