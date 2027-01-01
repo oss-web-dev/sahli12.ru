@@ -1,1 +1,0 @@
-import{d as n,o as t,c,a as s,_ as a}from"./Bqv69zha.js";const o={class:"flex items-center justify-center min-h-64"},d=n({__name:"index",setup(i){return(_,m)=>{const e=a;return t(),c("div",o,[s(e,{name:"i-lucide-loader-circle",class:"size-10 text-dimmed/25 animate-spin"})])}}});export{d as default};

@@ -1,0 +1,1 @@
+import"./D8C9WX07.js";const r=""+new URL("gosti.Ch_J1q_U.png",import.meta.url).href,t=""+new URL("sakhli.BFWupi8T.png",import.meta.url).href,i={gosti:r,sakhli:t};function s(o){if(o)return i[o.trim().toLowerCase()]}export{s as r};
