@@ -1,1 +1,0 @@
-import{d as n,u as t,c as o,a as s,o as a,_ as c}from"./DZGQfhIT.js";const i={class:"flex items-center justify-center min-h-64"},l=n({__name:"index",setup(m){return t({meta:[{name:"robots",content:"noindex, nofollow"}]}),(r,_)=>{const e=c;return a(),o("div",i,[s(e,{name:"i-lucide-loader-circle",class:"size-10 text-dimmed/25 animate-spin"})])}}});export{l as default};

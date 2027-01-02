@@ -1,0 +1,1 @@
+import{d as n,u as t,o,c as s,a,_ as c}from"./DI0Rruki.js";const i={class:"flex items-center justify-center min-h-64"},l=n({__name:"index",setup(m){return t({meta:[{name:"robots",content:"noindex, nofollow"}]}),(r,_)=>{const e=c;return o(),s("div",i,[a(e,{name:"i-lucide-loader-circle",class:"size-10 text-dimmed/25 animate-spin"})])}}});export{l as default};

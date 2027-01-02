@@ -1,1 +1,0 @@
-import{aL as a,ac as s,H as r}from"./DZGQfhIT.js";import{d as c}from"./DiglCzPO.js";function l(){const n=a(),o="mainContentRef",t=s(o);function e(){t.value?.scrollTo(0,0)}return r(()=>n.fullPath,()=>{e()}),{mainContentRefTitle:o,mainContentRef:t,toTop:e}}const m=c(l);export{m as u};
